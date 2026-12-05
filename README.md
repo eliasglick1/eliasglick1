@@ -20,6 +20,11 @@ I write **C++**, **C** and **Python** (and sometimes **JavaScript**), mainly gam
   <ul>
     <li><b><a href="https://github.com/eliasglick1/Chasm">Chasm</a></b> - A compiled language loosely based on C and C++.</li>
     <li><b><a href="https://github.com/eliasglick1/ConsoleTCG">ConsoleTCG</a></b> - A TCG held exclusively in your console, created in Python.</li>
+  </ul>
+
+  <b>⏸️ Temporarily Paused</b>:
+
+  <ul>
     <li><b><a href="https://github.com/eliasglick1/LogicSimulator">LogicSimulator</a></b> - A simple logic simulator starting from NAND.</li>
   </ul>
 
