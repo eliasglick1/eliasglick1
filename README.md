@@ -36,11 +36,11 @@ I write **C++**, **C** and **Python** (and sometimes **JavaScript**), mainly gam
 
 *Fluent* (understand concepts and standard libraries fluently and have built a finished project):
 
-[![Python, C++, HTML, CSS, JS](https://skillicons.dev/icons?i=py,cpp,html,css,js)](https://skillicons.dev)
+[![Python, C, HTML, CSS, JS](https://skillicons.dev/icons?i=py,c,html,css,js)](https://skillicons.dev)
 
 *Proficient* (still learning but have built in/building in):
 
-[![C, Rust](https://skillicons.dev/icons?i=c,rust)](https://skillicons.dev)
+[![C++, Rust](https://skillicons.dev/icons?i=cpp,rust)](https://skillicons.dev)
 
 *Conceptual* (understand concepts and planning to build in):
 
