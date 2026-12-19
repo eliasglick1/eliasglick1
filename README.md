@@ -34,7 +34,7 @@ I write **C**, **C++** and **Python**, mostly compilers, language tooling, and o
 
 ## 🎯 What I'm Learning or Exploring Next
 
-[![SQLite, Zig](https://skillicons.dev/icons?i=zig,sqlite)](https://skillicons.dev)
+[![SQLite, Zig](https://skillicons.dev/icons?i=sqlite,zig)](https://skillicons.dev)
 
 ---
 
