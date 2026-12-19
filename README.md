@@ -18,8 +18,6 @@ I write **C**, **C++** and **Python**, mostly compilers, language tooling, and o
     <li><b><a href="https://github.com/eliasglick1/Chasm">Chasm</a></b> - A compiled language loosely based on C and C++.</li>
   </ul>
 
-</details>
-
 ---
 
 ## ⚙️ Tech Stack
