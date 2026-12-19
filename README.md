@@ -30,11 +30,6 @@ I write **C**, **C++** and **Python**, mostly compilers, language tooling, and o
 
 [![C++, Rust](https://skillicons.dev/icons?i=cpp,rust)](https://skillicons.dev)
 
-*Conceptual* (understand concepts and planning to build in):
-
-Nothing right now.
-<!-- [![Tech Stack](https://skillicons.dev/icons?i=)](https://skillicons.dev) -->
-
 ---
 
 ## 🎯 What I'm Learning or Exploring Next
