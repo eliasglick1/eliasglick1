@@ -22,7 +22,7 @@ I write **C**, **C++** and **Python**, mostly compilers, language tooling, and o
 
 ## ⚙️ Tech Stack
 
-*Fluent* (understand concepts and standard libraries fluently and have built a finished project):
+*Fluent* (understand concepts and standard libraries fluently):
 
 [![Python, C, JS](https://skillicons.dev/icons?i=py,c,js)](https://skillicons.dev)
 
