@@ -16,6 +16,7 @@ I write **C**, **C++** and **Python**, mostly compilers, language tooling, and o
   <b>📋 In Progress</b>:
   <ul>
     <li><b><a href="https://github.com/eliasglick1/Chasm">Chasm</a></b> - A compiled language loosely based on C and C++.</li>
+    <li><b><a href="https://github.com/eliasglick1/ConsoleTCG">ConsoleTCG</a></b> - A trading card game in your terminal, made in C++.</li>
   </ul>
 
 ---
